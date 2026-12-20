@@ -117,9 +117,10 @@
 <br />
 
 
-### 📊 Estatísticas
-
 ---
+
+
+### 📊 Estatísticas
 
 <br />
 
@@ -127,8 +128,8 @@
   <a href="https://github.com/linorepos">
     <img 
       alt="GitHub Stats" 
-      height="160" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=linorepos&theme=default&layout=compact&custom_title=O que mais uso&langs_count=9" 
+      height="150" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=linorepos&theme=default&layout=compact&custom_title=Tecnologias&langs_count=9" 
     />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
